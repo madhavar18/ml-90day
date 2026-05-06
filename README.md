@@ -18,3 +18,15 @@ The performance isn't a trick. It's a different memory model.
 (data - mean) / std applies to an entire dataset in one line via
 broadcasting — the same operation that would take a nested loop in Python.
 This exact pattern is in every ML preprocessing pipeline.
+
+
+## Day 13 — Pandas: DataFrames, EDA, Titanic dataset
+
+### What I built
+titanic_eda.ipynb: a jupyter notebook consisting of various data analysis patterns and hypothesis answered.
+
+### Key insight
+Pandas gives you the dataframe - a 2D data structure with labelled rows and columns, each column having its own type, with built-in handling for missing values.
+A dataframe is a dictionary of NumPy arrays, all sharing the same index.
+Actual ML starts from EDA - Exploratory Data Analysis.
+EDA is not just about visualizing the data. It's about answering a hypothesis or answering a question about the data in use.
